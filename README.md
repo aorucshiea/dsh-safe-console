@@ -1,5 +1,5 @@
 项目的功能仍需完善，存在一部分显示问题的bug。
-# dsh-safe-tui
+# dsh-safe-cli
 
 [English](README.en.md)
 

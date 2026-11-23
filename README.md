@@ -1,4 +1,4 @@
-仍处于开发阶段，存在bug，下载后，请自行承担风险。
+项目的功能仍需完善，存在一部分显示问题的bug。
 # dsh-safe-tui
 
 [English](README.en.md)
